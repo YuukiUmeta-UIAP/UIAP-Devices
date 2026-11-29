@@ -34,7 +34,7 @@
 ## バイナリファイルを書き込む
 
 - 左用: [bin/pikokey_customed_for_split_keyboard_left_v1dot1_board.bin](bin/pikokey_customed_for_split_keyboard_left_v1dot1_board.bin)
-- 右用: [bin/pikokey_customed_for_split_keyboard_right_v1dot1_board.bin](bin/pikokey_customed_for_split_keyboard_left_v1dot1_board.bin)
+- 右用: [bin/pikokey_customed_for_split_keyboard_right_v1dot1_board.bin](bin/pikokey_customed_for_split_keyboard_right_v1dot1_board.bin)
 
 同時に2マイコンボードを書き込み待機させるとうまく書き込みできません。1ボードだけ書き込み待機させ、書き込みが終わったマイコンボードはUSBから外して下さい。
 
